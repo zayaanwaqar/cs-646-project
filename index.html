@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bank DApp - Flare Coston</title>
+</head>
+<body>
+
+    <h2>Bank DApp (Flare Coston)</h2>
+
+    <button id="connectBtn">Connect Wallet</button>
+    <p id="account">Not connected</p>
+
+    <h3>Deposit CFLR</h3>
+    <input id="depositAmount" type="number" placeholder="Amount (CFLR)">
+    <button id="depositBtn">Deposit</button>
+
+    <h3>Withdraw CFLR</h3>
+    <input id="withdrawAmount" type="number" placeholder="Amount (CFLR)">
+    <button id="withdrawBtn">Withdraw</button>
+
+    <h3>Check Your Balance</h3>
+    <button id="balanceBtn">Get Balance</button>
+    <p id="balanceDisplay">0 CFLR</p>
+
+
+    <!-- WORKING ethers.js CDN (USE THIS ONE) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.2/ethers.umd.min.js"></script>
+
+    <!-- Your JS file -->
+    <script src="app.js"></script>
+
+</body>
+</html>
